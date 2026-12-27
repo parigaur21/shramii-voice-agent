@@ -1,0 +1,12 @@
+{
+  "1":  { "inputs": ["1", "Washing machine is not draining, near City Mall. What is the visit charge?"] },
+  "2":  { "inputs": ["2"] },
+  "3":  { "inputs": ["1", "Actually, I will not be home"] },
+  "4":  { "answers": false },
+  "5":  { "inputs": ["3", "Geyser garam nahi ho raha, Shiv Mandir ke paas, 3 baje aana", "Theek hai, 5 baje"] },
+  "6":  { "inputs": ["1", "There is a burning smell from the oven"] },
+  "7":  { "inputs": ["1", "Dishwasher is leaking, near Central Park. How much will the repair cost?"] },
+  "8":  { "inputs": ["Do not call me again"] },
+  "9":  { "inputs": ["1", "मशीन से आवाज आ रही है, सरकारी स्कूल के पास"] },
+  "10": { "inputs": ["3", "Come sometime after lunch, maybe"] }
+}

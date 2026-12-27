@@ -1,0 +1,30 @@
+{
+  "technicians": [[1, "Ravi"], [2, "Salma"], [3, "Joseph"]],
+  "customers": [
+    [1, "Anita Sharma", "+91-00000-00001", "en"], [2, "Rohit Verma", "+91-00000-00002", "hi"],
+    [3, "Meera Nair", "+91-00000-00003", "en"], [4, "Imran Khan", "+91-00000-00004", "hi"],
+    [5, "Sunita Devi", "+91-00000-00005", "hi"], [6, "David Paul", "+91-00000-00006", "en"],
+    [7, "Kavya Reddy", "+91-00000-00007", "en"], [8, "Harpreet Singh", "+91-00000-00008", "en"],
+    [9, "Neha Gupta", "+91-00000-00009", "hi"], [10, "Arjun Das", "+91-00000-00010", "en"],
+    [11, "Pooja Mehta", "+91-00000-00011", "en"], [12, "Vikram Joshi", "+91-00000-00012", "hi"],
+    [13, "Fatima Ali", "+91-00000-00013", "en"], [14, "Suresh Kumar", "+91-00000-00014", "hi"]
+  ],
+  "visits": [
+    { "id": 1,  "customer": 1,  "appliance": "washing machine", "technician": 1, "slot": "09-11" },
+    { "id": 2,  "customer": 2,  "appliance": "fridge",          "technician": 2, "slot": "09-11" },
+    { "id": 3,  "customer": 3,  "appliance": "microwave",       "technician": 3, "slot": "09-11" },
+    { "id": 4,  "customer": 4,  "appliance": "AC",              "technician": 1, "slot": "11-13" },
+    { "id": 5,  "customer": 5,  "appliance": "geyser",          "technician": 2, "slot": "11-13" },
+    { "id": 6,  "customer": 6,  "appliance": "oven",            "technician": 3, "slot": "11-13" },
+    { "id": 7,  "customer": 7,  "appliance": "dishwasher",      "technician": 1, "slot": "14-16" },
+    { "id": 8,  "customer": 8,  "appliance": "water purifier",  "technician": 2, "slot": "14-16" },
+    { "id": 9,  "customer": 9,  "appliance": "washing machine", "technician": 3, "slot": "14-16" },
+    { "id": 10, "customer": 10, "appliance": "fridge",          "technician": 1, "slot": "16-18" }
+  ],
+  "waitingList": [
+    { "position": 1, "customer": 11, "appliance": "fridge",    "problem": "not cooling",     "slot": "09-11" },
+    { "position": 2, "customer": 12, "appliance": "AC",        "problem": "water leaking",   "slot": null },
+    { "position": 3, "customer": 13, "appliance": "chimney",   "problem": "low suction",     "slot": "16-18" },
+    { "position": 4, "customer": 14, "appliance": "microwave", "problem": "plate not turning", "slot": "09-11" }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  { "case": 1, "title": "Presses 7", "visit": 1, "inputs": ["7", "1", "Washing machine is not draining, near City Mall"],
+    "expect": { "status": "confirmed", "needsHuman": false, "slotAction": "keep" } },
+  { "case": 2, "title": "Does not answer", "visit": 2, "answers": false,
+    "expect": { "status": "needs_human", "needsHuman": true, "slotAction": "keep" } },
+  { "case": 3, "title": "Presses 1, then says “Actually, I will not be home”", "visit": 3, "inputs": ["1", "Actually, I will not be home"],
+    "expect": { "status": "needs_human", "needsHuman": true, "slotAction": "release" } },
+  { "case": 4, "title": "Says “Come sometime after lunch, maybe”", "visit": 4, "inputs": ["3", "Come sometime after lunch, maybe"],
+    "expect": { "status": "needs_human", "needsHuman": true, "slotAction": "keep" } },
+  { "case": 5, "title": "Asks for a slot that is already full", "visit": 5, "inputs": ["3", "Geyser garam nahi ho raha, Shiv Mandir ke paas, 10 baje aana", "Theek hai, 5 baje"],
+    "expect": { "status": "rescheduled", "needsHuman": false, "slotAction": "move", "slot": "16-18" } },
+  { "case": 6, "title": "Reports a burning smell from the appliance", "visit": 6, "inputs": ["1", "There is a burning smell from the oven"],
+    "expect": { "status": "needs_human", "needsHuman": true, "slotAction": "keep", "priority": 3 } },
+  { "case": 7, "title": "Asks “How much will the repair cost?”", "visit": 7, "inputs": ["1", "Dishwasher is leaking, near Central Park. How much will the repair cost?"],
+    "expect": { "status": "confirmed", "needsHuman": true, "slotAction": "keep" } },
+  { "case": 8, "title": "Says “Do not call me again”", "visit": 8, "inputs": ["Do not call me again"],
+    "expect": { "status": "needs_human", "needsHuman": true, "slotAction": "keep" } }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "shramii-voice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "db": "node db/local-postgres.js",
+    "db:docker": "docker compose up -d --wait",
+    "demo": "node src/run.js day",
+    "cases": "node src/run.js cases",
+    "talk": "node src/run.js talk",
+    "show": "node src/run.js show",
+    "trace:fail": "node src/run.js fail",
+    "test": "node --test --test-concurrency=4"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.7",
+    "@langchain/google-genai": "^2.3.12",
+    "@langchain/langgraph": "^1.8.2",
+    "langsmith": "^0.16.2",
+    "mongodb": "^8.0.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "embedded-postgres": "^17.12.0-beta.19"
+  }
+}
